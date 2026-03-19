@@ -1,0 +1,8 @@
+Vaishnav\pageObjects\CheckOutPage.class
+Vaishnav\pageObjects\LandingPage.class
+Vaishnav\pageObjects\CartPage.class
+Vaishnav\pageObjects\ConfirmationPage.class
+Vaishnav\resources\ExtentReporterNG.class
+Vaishnav\AbstractComponent\AbstractComponent.class
+Vaishnav\pageObjects\ProductCatalogue.class
+Vaishnav\pageObjects\OrderPage.class
