@@ -28,7 +28,7 @@ public void loginErrorValidation() throws InterruptedException, IOException {
 	@Test
 	public void productErrorValidation() throws InterruptedException, IOException {
 			String productName = "ZARA COAT 3";
-			//LandingPage landingPage =  launchApplication();
+			///LandingPage landingPage =  launchApplication();
 		    
 			ProductCatalogue productCatalogue = landingPage.loginApplication("vaishnav2@gmail.com", "Vaishnav2");
 			List<WebElement>products = productCatalogue.getProductList();

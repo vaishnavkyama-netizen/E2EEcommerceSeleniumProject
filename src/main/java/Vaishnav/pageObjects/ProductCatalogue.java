@@ -62,7 +62,7 @@ public class ProductCatalogue extends AbstractComponent {
 	}
 
 	//public void addingToCart() {
-		//WebElement addToCart = prod;
+		//WebElement addToCart = proddd;
 		//((JavascriptExecutor) driver).executeScript("arguments[0].click();", addToCart);
 		//cartPage.click();
 
