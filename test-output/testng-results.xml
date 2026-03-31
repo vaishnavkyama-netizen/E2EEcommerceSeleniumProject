@@ -1,27 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-23T00:20:03 IST" name="Default suite" finished-at="2026-02-23T00:20:13 IST" duration-ms="9673">
+  <suite started-at="2026-03-24T01:02:42 IST" name="Default suite" finished-at="2026-03-24T01:03:42 IST" duration-ms="60063">
     <groups>
+      <group name="Purchase">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" name="submitOrder" class="Vaishnav07.tests.SubmitOrderTest"/>
+      </group> <!-- Purchase -->
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationsTest.loginErrorValidation()[pri:0, instance:Vaishnav07.tests.ErrorValidationsTest@33b1c5c5]" name="loginErrorValidation" class="Vaishnav07.tests.ErrorValidationsTest"/>
+      </group> <!-- ErrorHandling -->
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumber.TestNGTestRunner@15a34df2]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumber.TestNGTestRunner@10b9db7b]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-02-23T00:20:03 IST" name="Default test" finished-at="2026-02-23T00:20:13 IST" duration-ms="9673">
-      <class name="cucumber.TestNGTestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:cucumber.TestNGTestRunner@15a34df2]" started-at="2026-02-23T00:20:03 IST" name="setUpClass" finished-at="2026-02-23T00:20:03 IST" duration-ms="484" status="PASS">
+    <test started-at="2026-03-24T01:02:42 IST" name="Default test" finished-at="2026-03-24T01:03:42 IST" duration-ms="60063">
+      <class name="Vaishnav07.tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" started-at="2026-03-24T01:02:42 IST" name="launchApplication" finished-at="2026-03-24T01:02:47 IST" duration-ms="4600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" started-at="2026-03-24T01:02:47 IST" name="submitOrder" data-provider="getData" finished-at="2026-03-24T01:02:56 IST" duration-ms="9347" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@28f9fedd]]>
+                <![CDATA[{password=Vaishnav2, email=vaishnav2@gmail.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" started-at="2026-03-24T01:02:56 IST" name="tearDown" finished-at="2026-03-24T01:02:57 IST" duration-ms="363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" started-at="2026-03-24T01:02:57 IST" name="launchApplication" finished-at="2026-03-24T01:02:59 IST" duration-ms="1896" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" started-at="2026-03-24T01:02:59 IST" name="submitOrder" data-provider="getData" finished-at="2026-03-24T01:03:06 IST" duration-ms="7699" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Karthik1002, email=karthik85@gmail.com, productName=ADIDAS ORIGINAL}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" started-at="2026-03-24T01:03:06 IST" name="tearDown" finished-at="2026-03-24T01:03:07 IST" duration-ms="291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" started-at="2026-03-24T01:03:07 IST" name="launchApplication" finished-at="2026-03-24T01:03:14 IST" duration-ms="7243" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryPage()[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" started-at="2026-03-24T01:03:14 IST" name="OrderHistoryPage" finished-at="2026-03-24T01:03:17 IST" depends-on-methods="Vaishnav07.tests.SubmitOrderTest.submitOrder" duration-ms="3495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Vaishnav07.tests.SubmitOrderTest@75cd8043]" started-at="2026-03-24T01:03:17 IST" name="tearDown" finished-at="2026-03-24T01:03:18 IST" duration-ms="391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Vaishnav07.tests.SubmitOrderTest -->
+      <class name="Vaishnav07.tests.ErrorValidationsTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Vaishnav07.tests.ErrorValidationsTest@33b1c5c5]" started-at="2026-03-24T01:03:18 IST" name="launchApplication" finished-at="2026-03-24T01:03:20 IST" duration-ms="2061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="loginErrorValidation()[pri:0, instance:Vaishnav07.tests.ErrorValidationsTest@33b1c5c5]" started-at="2026-03-24T01:03:20 IST" name="loginErrorValidation" finished-at="2026-03-24T01:03:20 IST" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Vaishnav07.tests.ErrorValidationsTest@33b1c5c5]" started-at="2026-03-24T01:03:20 IST" name="tearDown" finished-at="2026-03-24T01:03:20 IST" duration-ms="347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Vaishnav07.tests.ErrorValidationsTest@33b1c5c5]" started-at="2026-03-24T01:03:20 IST" name="launchApplication" finished-at="2026-03-24T01:03:24 IST" duration-ms="3444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productErrorValidation()[pri:0, instance:Vaishnav07.tests.ErrorValidationsTest@33b1c5c5]" started-at="2026-03-24T01:03:24 IST" name="productErrorValidation" finished-at="2026-03-24T01:03:31 IST" duration-ms="7090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Vaishnav07.tests.ErrorValidationsTest@33b1c5c5]" started-at="2026-03-24T01:03:31 IST" name="tearDown" finished-at="2026-03-24T01:03:31 IST" duration-ms="430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Vaishnav07.tests.ErrorValidationsTest -->
+      <class name="cucumber.TestNGTestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:cucumber.TestNGTestRunner@10b9db7b]" started-at="2026-03-24T01:03:31 IST" name="setUpClass" finished-at="2026-03-24T01:03:32 IST" duration-ms="476" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@59f3426f]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumber.TestNGTestRunner@15a34df2]" started-at="2026-02-23T00:20:03 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-23T00:20:13 IST" duration-ms="9140" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumber.TestNGTestRunner@10b9db7b]" started-at="2026-03-24T01:03:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-24T01:03:42 IST" duration-ms="10147" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -30,14 +114,14 @@
             </param>
             <param index="1">
               <value>
-                <![CDATA["Error validation"]]>
+                <![CDATA["Purchase the order from Ecommerce Website"]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:cucumber.TestNGTestRunner@15a34df2]" started-at="2026-02-23T00:20:13 IST" name="tearDownClass" finished-at="2026-02-23T00:20:13 IST" duration-ms="18" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:cucumber.TestNGTestRunner@10b9db7b]" started-at="2026-03-24T01:03:42 IST" name="tearDownClass" finished-at="2026-03-24T01:03:42 IST" duration-ms="18" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
